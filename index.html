@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Connect with Sushim Ranjan Dutta, Manager – Talent Acquisition, HR at VSL PowerHive.">
+  <title>Sushim Ranjan Dutta | Digital Business Card</title>
+  <style>
+    :root {
+      --navy: #102b46;
+      --blue: #1769aa;
+      --ink: #172b3d;
+      --muted: #627487;
+      --line: #e3eaf0;
+      --paper: #ffffff;
+      --soft: #f3f7fa;
+      --accent: #36a5d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background:
+        radial-gradient(ellipse at 85% 5%, rgba(54,165,216,.12), transparent 34rem),
+        linear-gradient(180deg, #f5f8fb 0%, #edf3f7 100%);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    .shell { width: min(100% - 32px, 520px); margin: 0 auto; padding: 28px 0 36px; }
+    .card {
+      overflow: hidden; background: var(--paper); border: 1px solid rgba(16,43,70,.08);
+      border-radius: 26px; box-shadow: 0 24px 70px rgba(16,43,70,.12);
+      animation: card-in .8s cubic-bezier(.2,.8,.2,1) both;
+    }
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      padding: 34px 28px 30px; color: white;
+      background: linear-gradient(135deg, #102b46 0%, #173f63 62%, #145b83 100%);
+    }
+    .hero::before, .hero::after {
+      content: ""; position: absolute; z-index: -1; border: 1px solid rgba(255,255,255,.13);
+      border-radius: 50%; animation: drift 12s ease-in-out infinite alternate;
+    }
+    .hero::before { width: 290px; height: 290px; right: -130px; top: -170px; }
+    .hero::after { width: 210px; height: 210px; right: -85px; top: -120px; animation-delay: -4s; }
+    .logo-wrap {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #fff; padding: 10px 14px; border-radius: 12px;
+      animation: fade-up .8s .08s both;
+    }
+    .logo { display: block; width: auto; max-width: 190px; max-height: 64px; object-fit: contain; }
+    .eyebrow { margin: 28px 0 8px; color: #b9d9ed; text-transform: uppercase; letter-spacing: .16em; font-size: .7rem; font-weight: 700; animation: fade-up .7s .18s both; }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 2.65rem); line-height: 1.08; letter-spacing: -.045em; animation: fade-up .7s .27s both; }
+    .role { margin: 12px 0 0; color: #e4eef5; font-size: 1rem; line-height: 1.5; animation: fade-up .7s .36s both; }
+    .company { margin: 5px 0 0; color: #b9d9ed; font-size: .92rem; animation: fade-up .7s .42s both; }
+    .intro { margin: 23px 0 0; max-width: 360px; color: #fff; font-size: .94rem; line-height: 1.6; animation: fade-up .7s .5s both; }
+    .body { padding: 26px 24px 24px; }
+    .section-label { margin: 0 0 14px; color: #718397; font-size: .7rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .actions { display: grid; gap: 11px; }
+    .btn {
+      min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 14px 16px; border-radius: 13px; text-decoration: none; font-weight: 750;
+      font-size: .94rem; border: 1px solid transparent; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn:hover, .btn:focus-visible { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(16,43,70,.13); }
+    .btn:focus-visible { outline: 3px solid rgba(54,165,216,.4); outline-offset: 3px; }
+    .primary { color: #fff; background: var(--navy); }
+    .secondary { color: var(--navy); background: #fff; border-color: #dce6ee; }
+    .linkedin { color: #075b9c; background: #eef7fc; border-color: #d9ebf6; }
+    .contact-list { margin-top: 25px; padding-top: 21px; border-top: 1px solid var(--line); display: grid; gap: 15px; }
+    .detail { display: flex; align-items: flex-start; gap: 12px; color: var(--muted); font-size: .9rem; line-height: 1.45; overflow-wrap: anywhere; }
+    .detail strong { display: block; margin-bottom: 2px; color: var(--ink); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+    .ico { width: 20px; flex: 0 0 20px; color: var(--blue); text-align: center; font-weight: 800; }
+    .detail a { text-decoration: none; }
+    .detail a:hover { text-decoration: underline; }
+    .footer { padding: 0 24px 25px; color: #8291a0; text-align: center; font-size: .78rem; }
+    .footer a { color: var(--blue); text-decoration: none; font-weight: 700; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.8,.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @keyframes card-in { from { opacity: 0; transform: translateY(18px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @keyframes fade-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drift { from { transform: translate3d(0,0,0) rotate(0deg); } to { transform: translate3d(-12px,16px,0) rotate(12deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <article class="card">
+      <header class="hero">
+        <div class="logo-wrap">
+          <img class="logo" src="assets/powerhive-logo.webp" alt="VSL PowerHive logo">
+        </div>
+        <p class="eyebrow">Digital Business Card</p>
+        <h1>Sushim Ranjan Dutta</h1>
+        <p class="role">Manager – Talent Acquisition, HR</p>
+        <p class="company">VSL PowerHive | Vikram Solar</p>
+        <p class="intro">Talent Acquisition&nbsp; | &nbsp;Employer Branding&nbsp; | &nbsp;AI-Native Product Building</p>
+      </header>
+
+      <section class="body">
+        <p class="section-label reveal">Let's connect</p>
+        <div class="actions reveal">
+          <a class="btn primary" href="https://vikramgroup-my.sharepoint.com/:u:/g/personal/sushim_dutta_vslpowerhive_com/IQClnsKZfUUMTbLt_puvL7j7AWCyqkLd_zhVxCRL0KfifMA?e=kmg41k" target="_blank" rel="noopener">↓&nbsp; Save my contact</a>
+          <a class="btn linkedin" href="https://www.linkedin.com/in/sushim-ranjan-dutta-3a6650204/" target="_blank" rel="noopener">in&nbsp; Connect on LinkedIn</a>
+          <a class="btn secondary" href="mailto:sushim.dutta@vslpowerhive.com">✉&nbsp; Email me</a>
+          <a class="btn secondary" href="tel:+916292338268">☎&nbsp; Call me</a>
+          <a class="btn secondary" href="https://wa.me/916292338268" target="_blank" rel="noopener">◉&nbsp; WhatsApp</a>
+        </div>
+
+        <div class="contact-list reveal">
+          <div class="detail"><span class="ico">✉</span><div><strong>Email</strong><a href="mailto:sushim.dutta@vslpowerhive.com">sushim.dutta@vslpowerhive.com</a></div></div>
+          <div class="detail"><span class="ico">☎</span><div><strong>Phone</strong><a href="tel:+916292338268">+91 62923 38268</a></div></div>
+          <div class="detail"><span class="ico">↗</span><div><strong>Company website</strong><a href="https://vslpowerhive.com/" target="_blank" rel="noopener">vslpowerhive.com</a></div></div>
+        </div>
+      </section>
+      <footer class="footer">Looking forward to connecting with you.<br><br><a href="https://vslpowerhive.com/" target="_blank" rel="noopener">VSL PowerHive · Vikram Solar</a></footer>
+    </article>
+  </main>
+  <script>
+    // Reveal content as it enters view; gracefully show everything if unsupported.
+    const items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(item => observer.observe(item));
+    } else {
+      items.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
